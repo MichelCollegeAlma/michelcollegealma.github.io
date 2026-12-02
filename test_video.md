@@ -8,3 +8,5 @@
 [![alt text](https://img.youtube.com/vi/video-id/0.jpg)](https://www.youtube.com/watch?v=video-id)
 
 [![alt text](https://collegealma.sharepoint.com/:v:/r/sites/DeptInformatique/Documents%20partages/test/Tequila.mp4?d=wc55bd06b77834743820ec13c08b96c74&csf=1&web=1&e=kQCbl0)](https://collegealma.sharepoint.com/:v:/r/sites/DeptInformatique/Documents%20partages/test/Tequila.mp4?d=wc55bd06b77834743820ec13c08b96c74&csf=1&web=1&e=kQCbl0)
+
+[![Watch the video](https://i.sstatic.net/Vp2cE.png)](https://youtu.be/vt5fpE0bzSY)
